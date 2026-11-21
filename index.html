@@ -59,7 +59,7 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:26px 0 52px;colo
 "headline":"2026 中国怎么用 ChatGPT / Claude / Gemini？注册、防封号与网络环境手册",
 "inLanguage":"zh-CN",
 "datePublished":"2026-09-21",
-"dateModified":"2026-11-12",
+"dateModified":"2026-11-21",
 "author":{"@type":"Person","name":"AI 访问手册"},
 "description":"在中国大陆稳定使用 ChatGPT、Claude、Gemini：注册要点、封号原因与防封清单、常见报错对照表、网络环境选择。"
 }
@@ -78,6 +78,7 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:26px 0 52px;colo
 {"@type":"Question","name":"Gemini 免费版还能用 Pro 模型吗？","acceptedAnswer":{"@type":"Answer","text":"2026 年 10 月 9 日起不能了。个人账号没有订阅的只能用 Flash-Lite，AI Plus 能用 Flash，Pro 需要 AI Pro 或 AI Ultra 订阅；AI Plus 用户从 11 月 13 日起也不能再选 Pro。"}},
 {"@type":"Question","name":"用 Claude Code、API 或云平台接 Claude，是不是就不受地区限制？","acceptedAnswer":{"@type":"Answer","text":"不是。2026 年 11 月 12 日生效的支持地区政策写明，适用于 Claude 的应用（包括 Claude Code、Cowork）、API 和开发者平台，以及通过云平台和授权经销商提供的 Claude 模型；判断标准是使用的人当时在哪。人在中国大陆、香港或澳门，换哪个渠道都在服务范围之外。"}},
 {"@type":"Question","name":"Claude 让我做身份验证，该传证件吗？","acceptedAnswer":{"@type":"Answer","text":"先想清楚再传。证件和自拍由第三方公司 Persona 收集保存，保存多久 Anthropic 没有公开；Anthropic 不支持中国大陆、香港和澳门，2026 年 11 月 12 日起生效的支持地区政策看的是你人在哪，传了证件也不保证不封。要不要传是你自己的判断，但绝对不要用别人的证件。"}},
+{"@type":"Question","name":"Claude 账号被停用后申诉，钱能退回来吗？","acceptedAnswer":{"@type":"Answer","text":"有人能。2026 年 11 月中旬有用户反映，申诉通过后账号退回免费版、订阅费退回；也有人申诉十来天没有回音。Anthropic 没有公开申诉时限和退款规则。被停用后尽快申诉，如实写用途；通过 App Store 订阅的，可以同时向苹果申请退款。网上卖的「代做身份验证」是冒用他人身份，别碰。"}},
 {"@type":"Question","name":"在中国用 ChatGPT 选什么样的网络工具？","acceptedAnswer":{"@type":"Answer","text":"AI 场景只看三个指标：出口 IP 干不干净（共用人数）、地区稳不稳定、断线恢复快不快。免费 VPN 共用人数太多基本不可用；选择时确认：有免费试用、能固定地区、有智能分流、断线自动重连、找得到客服。"}}
 ]
 }
@@ -89,7 +90,7 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:26px 0 52px;colo
 <div class="wrap">
 <h1>2026 中国怎么用 <em>ChatGPT / Claude / Gemini</em>？<br>注册、防封号与网络环境手册</h1>
 <p>能看 YouTube 不代表能用 ChatGPT——AI 平台对网络的判定标准完全不同。这份手册整理了在国内使用三大 AI 工具的完整打法：注册要点、封号原因、报错排查、网络环境怎么选。</p>
-<div class="meta">最后核实：2026 年 11 月 12 日 · 长期更新，欢迎收藏 ⭐ · <a href="https://github.com/chinesevpn/chatgpt-vpn-guide">GitHub 版</a></div>
+<div class="meta">最后核实：2026 年 11 月 21 日 · 长期更新，欢迎收藏 ⭐ · <a href="https://github.com/chinesevpn/chatgpt-vpn-guide">GitHub 版</a></div>
 </div>
 </header>
 
@@ -112,6 +113,31 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:26px 0 52px;colo
 <section id="news">
 <h2>AI 访问动态（持续更新）</h2>
 <p class="note">这里记录和「在国内用 AI 工具」直接相关的新变化，以及它对你意味着什么。新的在上，旧的往下沉。</p>
+<div class="card">
+<h3>2026-11-21｜Claude 地区政策生效第一周：证件验证通过照样被停，有人申诉拿回了钱，有人在卖「代做验证」</h3>
+<p><strong>一、这一周看到的几种情况。</strong></p>
+<p>下面都来自 V2EX 上的用户自述，我没法逐条核实，但几条帖子对得上：</p>
+<ul>
+<li>11 月 11 日一条帖子：用 Claude 写代码的 Max 用户被封，申诉没有结果。回复里好几个人说 Pro 用了一两周就弹出身份验证，用护照通过之后很快被停用；</li>
+<li>11 月 14 日一条帖子：2023 年注册的老账号，Max 5x，固定美国家宽 IP，半年没换过。12 日早上弹出验证页，国家选了中国，上传护照和人脸，验证通过后不到一分钟账号被停用。当晚申诉，第二天上午通过，账号退回免费版，订阅费退了；下午用原来的卡重新订阅，能正常用。回复里一个人申诉十来天没回音，另一个人 6 小时就通过了；</li>
+<li>11 月 21 日一条帖子：13、14 日那波被封的，等了十天左右换了一种证件重新验证，通过了。回复里有人指出，这其实是验证这一步过了，和封号被解开不是一回事。</li>
+</ul>
+<p><strong>二、从这些帖子能看出几点。</strong></p>
+<ul>
+<li><strong>验证通过不等于能继续用。</strong>证件只证明你是谁，政策看的是你人在哪，护照过了照样被停；</li>
+<li><strong>申诉不是完全没用。</strong>至少有人第二天就恢复了，或者拿回了订阅费。但有没有回音、多久回，全看运气，Anthropic 没公布任何规则；</li>
+<li><strong>有人在卖 50 元一次的「代做身份验证」。</strong>说白了是拿别人的证件和脸替你过，属于冒用身份；号随时可能再被封，你的账号和付款信息也交到了陌生人手里；</li>
+<li>Anthropic 到今天没有公开说明这一轮验证和停用了多少账号。</li>
+</ul>
+<p><strong>我的建议：</strong></p>
+<ul>
+<li><strong>还在付费的，先把自动续费关掉</strong>，改成用一个月付一个月，别再充年费；</li>
+<li><strong>被停用了，先申诉，至少争取把没用完的钱要回来</strong>。申诉如实写用途，别编；通过 App Store 订阅的，可以同时在苹果那边申请退款；</li>
+<li><strong>「代做验证」「包过 KYC」一律别碰</strong>，上面说了原因；</li>
+<li>重要的对话和项目先导出，手边备好 ChatGPT 或 Gemini，见下面 FAQ。</li>
+</ul>
+<p style="font-size:13px;color:var(--muted)">本期参考：<a href="https://www.v2ex.com/t/1256017" rel="nofollow">V2EX 11-11</a> · <a href="https://www.v2ex.com/t/1257045" rel="nofollow">V2EX 11-14</a> · <a href="https://www.v2ex.com/t/1258705" rel="nofollow">V2EX 11-21</a> · <a href="https://www.anthropic.com/supported-countries" rel="nofollow">Anthropic 支持地区政策</a></p>
+</div>
 <div class="card">
 <h3>2026-11-12｜Claude 支持地区政策今天生效：Claude Code、API、云平台都写进去了；生效前一天又一轮身份验证</h3>
 <p><strong>一、今天起正式生效，范围比很多人以为的大。</strong></p>
@@ -347,6 +373,8 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:26px 0 52px;colo
 <p>不是。2026 年 11 月 12 日生效的支持地区政策写明，适用于 Claude 的应用（包括 Claude Code、Cowork）、API 和开发者平台，以及通过云平台和授权经销商提供的 Claude 模型；判断标准是使用的人当时在哪。人在中国大陆、香港或澳门，换哪个渠道都在服务范围之外。见上面的 <a href="#news">AI 访问动态</a>。</p></details>
 <details><summary>Claude 让我做身份验证，该传证件吗？</summary>
 <p>先想清楚再传。证件和自拍由第三方公司 Persona 收集保存，保存多久 Anthropic 没有公开；Anthropic 不支持中国大陆、香港和澳门，2026 年 11 月 12 日起生效的支持地区政策看的是你人在哪，传了证件也不保证不封。要不要传是你自己的判断，但绝对不要用别人的证件。见上面的 <a href="#news">AI 访问动态</a>。</p></details>
+<details><summary>Claude 账号被停用后申诉，钱能退回来吗？</summary>
+<p>有人能。2026 年 11 月中旬有用户反映，申诉通过后账号退回免费版、订阅费退回；也有人申诉十来天没有回音。Anthropic 没有公开申诉时限和退款规则。被停用后尽快申诉，如实写用途；通过 App Store 订阅的，可以同时向苹果申请退款。网上卖的「代做身份验证」是冒用他人身份，别碰。见上面的 <a href="#news">AI 访问动态</a>。</p></details>
 <details><summary>Gemini 免费版还能用 Pro 模型吗？</summary>
 <p>2026 年 10 月 9 日起不能了。个人账号没有订阅的只能用 Flash-Lite，AI Plus 能用 Flash，Pro 要 AI Pro 或 AI Ultra 订阅；AI Plus 用户从 11 月 13 日起也不能再选 Pro。见上面的 <a href="#news">AI 访问动态</a>。</p></details>
 <details><summary>敏感时期（十一、重要会议）AI 工具也会受影响吗？</summary>
