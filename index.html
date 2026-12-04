@@ -59,7 +59,7 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:26px 0 52px;colo
 "headline":"2026 中国怎么用 ChatGPT / Claude / Gemini？注册、防封号与网络环境手册",
 "inLanguage":"zh-CN",
 "datePublished":"2026-09-21",
-"dateModified":"2026-11-27",
+"dateModified":"2026-12-04",
 "author":{"@type":"Person","name":"AI 访问手册"},
 "description":"在中国大陆稳定使用 ChatGPT、Claude、Gemini：注册要点、封号原因与防封清单、常见报错对照表、网络环境选择。"
 }
@@ -79,6 +79,7 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:26px 0 52px;colo
 {"@type":"Question","name":"用 Claude Code、API 或云平台接 Claude，是不是就不受地区限制？","acceptedAnswer":{"@type":"Answer","text":"不是。2026 年 11 月 12 日生效的支持地区政策写明，适用于 Claude 的应用（包括 Claude Code、Cowork）、API 和开发者平台，以及通过云平台和授权经销商提供的 Claude 模型；判断标准是使用的人当时在哪。人在中国大陆、香港或澳门，换哪个渠道都在服务范围之外。"}},
 {"@type":"Question","name":"Claude 让我做身份验证，该传证件吗？","acceptedAnswer":{"@type":"Answer","text":"先想清楚再传。证件和自拍由第三方公司 Persona 收集保存，保存多久 Anthropic 没有公开；Anthropic 不支持中国大陆、香港和澳门，2026 年 11 月 12 日起生效的支持地区政策看的是你人在哪，传了证件也不保证不封。要不要传是你自己的判断，但绝对不要用别人的证件。"}},
 {"@type":"Question","name":"Claude 账号被停用后申诉，钱能退回来吗？","acceptedAnswer":{"@type":"Answer","text":"有人能。2026 年 11 月中旬有用户反映，申诉通过后账号退回免费版、订阅费退回；也有人申诉十来天没有回音。Anthropic 没有公开申诉时限和退款规则。被停用后尽快申诉，如实写用途；通过 App Store 订阅的，可以同时向苹果申请退款。网上卖的「代做身份验证」是冒用他人身份，别碰。"}},
+{"@type":"Question","name":"ChatGPT 突然要我验证年龄，是要实名了吗？","acceptedAnswer":{"@type":"Answer","text":"不是普遍实名。按 OpenAI 帮助中心的说法，部分地区的用户需要验证年龄，页面上点名的只有意大利，由第三方公司 Persona 处理，可能要自拍或证件；另一种情况是成年人被误判进了青少年模式，可以通过验证改回来。弹出验证时先确认页面是 OpenAI 官方的，别在来路不明的链接里上传证件。"}},
 {"@type":"Question","name":"Gemini 在香港能用了，在大陆能用吗？","acceptedAnswer":{"@type":"Answer","text":"按 Google 的支持地区名单，Gemini 网页版已经包括香港和澳门，中国大陆只写了「仅限 Workspace」，也就是只有企业 Workspace 账号；Gemini API 和 Google AI Studio 的名单里港澳和大陆都没有。人在大陆用个人 Google 账号，依然不在支持范围内。"}},
 {"@type":"Question","name":"在中国用 ChatGPT 选什么样的网络工具？","acceptedAnswer":{"@type":"Answer","text":"AI 场景只看三个指标：出口 IP 干不干净（共用人数）、地区稳不稳定、断线恢复快不快。免费 VPN 共用人数太多基本不可用；选择时确认：有免费试用、能固定地区、有智能分流、断线自动重连、找得到客服。"}}
 ]
@@ -91,7 +92,7 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:26px 0 52px;colo
 <div class="wrap">
 <h1>2026 中国怎么用 <em>ChatGPT / Claude / Gemini</em>？<br>注册、防封号与网络环境手册</h1>
 <p>能看 YouTube 不代表能用 ChatGPT——AI 平台对网络的判定标准完全不同。这份手册整理了在国内使用三大 AI 工具的完整打法：注册要点、封号原因、报错排查、网络环境怎么选。</p>
-<div class="meta">最后核实：2026 年 11 月 27 日 · 长期更新，欢迎收藏 ⭐ · <a href="https://github.com/chinesevpn/chatgpt-vpn-guide">GitHub 版</a></div>
+<div class="meta">最后核实：2026 年 12 月 4 日 · 长期更新，欢迎收藏 ⭐ · <a href="https://github.com/chinesevpn/chatgpt-vpn-guide">GitHub 版</a></div>
 </div>
 </header>
 
@@ -114,6 +115,33 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:26px 0 52px;colo
 <section id="news">
 <h2>AI 访问动态（持续更新）</h2>
 <p class="note">这里记录和「在国内用 AI 工具」直接相关的新变化，以及它对你意味着什么。新的在上，旧的往下沉。</p>
+<div class="card">
+<h3>2026-12-04｜这一周没有针对中国用户的新规；ChatGPT 12 月 11 日起只剩一种语音，年龄验证目前点名的只有意大利</h3>
+<p><strong>一、先说没有的：这一周三家都没出新的地区规定。</strong></p>
+<p>我把 OpenAI、Anthropic、Google 这一周的更新记录翻了一遍，没有一条和中国大陆、香港、澳门有关，也没有新的身份验证或封号规则。上两期说的 Claude 地区政策、OpenAI 管中转平台，都还在原样执行。没有新消息，对在国内用 AI 的人来说算是好消息。</p>
+<p><strong>二、ChatGPT 的语音 12 月 11 日起只剩一种。</strong></p>
+<p>OpenAI 帮助中心写明：</p>
+<ul>
+<li>12 月 11 日起，「设置 → 语音」里的 Advanced 和 Standard 两种语音模式下线，之前选了这两种的，会自动换成 Live 语音（背后是 GPT-Live）；</li>
+<li>以前的语音对话都还在历史记录里，可以接着用文字或语音聊；</li>
+<li>自定义 GPT 的语音、实时视频和共享屏幕，暂时还用原来的 Advanced 语音。</li>
+</ul>
+<p>跟网络有关的一点：实时语音比打字更吃网络，线路一抖就断。用语音练口语的，晚上高峰时段断断续续，先别怀疑账号，换个节点或者等一等再试。</p>
+<p><strong>三、ChatGPT 让你验证年龄，别慌。</strong></p>
+<p>最近有人问：ChatGPT 突然说要验证年龄，是不是要实名了？按 OpenAI 帮助中心的说法：</p>
+<ul>
+<li>部分地区的用户需要先验证年龄才能继续用，页面上点名的只有意大利，用的是第三方公司 Persona，方式可能是自拍、证件或者两样都要；</li>
+<li>另一种情况是，成年人被系统误判成了未成年人，进了「青少年模式」，可以通过验证改回来；</li>
+<li>OpenAI 说它拿不到你的证件和自拍，只拿到判断年龄需要的结果。</li>
+</ul>
+<p>所以人不在意大利、也没被误判的，一般碰不到。真弹出来了，先看清楚页面是不是 OpenAI 官方的，再决定要不要传，千万别在来路不明的链接里上传证件。</p>
+<p><strong>我的建议：</strong></p>
+<ul>
+<li>年底各家都在搞年付优惠，<strong>AI 订阅别冲年费</strong>，Claude 那边的封号风险还在，按月付最稳；</li>
+<li>任何让你上传证件、自拍的页面，先确认网址是官方的。</li>
+</ul>
+<p style="font-size:13px;color:var(--muted)">本期参考：<a href="https://help.openai.com/en/articles/20001638" rel="nofollow">OpenAI 语音下线说明</a> · <a href="https://help.openai.com/en/articles/8411987-why-am-i-being-asked-to-verify-your-age" rel="nofollow">OpenAI 年龄验证说明</a></p>
+</div>
 <div class="card">
 <h3>2026-11-27｜OpenAI 11 月 20 日起管中转：做 API 中转要先审批；Gemini 名单里有了港澳，大陆只有 Workspace</h3>
 <p><strong>一、OpenAI 新版使用政策：中转平台要先拿到批准。</strong></p>
@@ -404,6 +432,8 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:26px 0 52px;colo
 <p>先想清楚再传。证件和自拍由第三方公司 Persona 收集保存，保存多久 Anthropic 没有公开；Anthropic 不支持中国大陆、香港和澳门，2026 年 11 月 12 日起生效的支持地区政策看的是你人在哪，传了证件也不保证不封。要不要传是你自己的判断，但绝对不要用别人的证件。见上面的 <a href="#news">AI 访问动态</a>。</p></details>
 <details><summary>Claude 账号被停用后申诉，钱能退回来吗？</summary>
 <p>有人能。2026 年 11 月中旬有用户反映，申诉通过后账号退回免费版、订阅费退回；也有人申诉十来天没有回音。Anthropic 没有公开申诉时限和退款规则。被停用后尽快申诉，如实写用途；通过 App Store 订阅的，可以同时向苹果申请退款。网上卖的「代做身份验证」是冒用他人身份，别碰。见上面的 <a href="#news">AI 访问动态</a>。</p></details>
+<details><summary>ChatGPT 突然要我验证年龄，是要实名了吗？</summary>
+<p>不是普遍实名。按 OpenAI 帮助中心的说法，部分地区的用户需要验证年龄，页面上点名的只有意大利，由第三方公司 Persona 处理，可能要自拍或证件；另一种情况是成年人被误判进了青少年模式，可以通过验证改回来。弹出验证时先确认页面是 OpenAI 官方的，别在来路不明的链接里上传证件。见上面的 <a href="#news">AI 访问动态</a>。</p></details>
 <details><summary>Gemini 在香港能用了，在大陆能用吗？</summary>
 <p>按 Google 的支持地区名单，Gemini 网页版已经包括香港和澳门，中国大陆只写了「仅限 Workspace」，也就是只有企业 Workspace 账号；Gemini API 和 Google AI Studio 的名单里港澳和大陆都没有。人在大陆用个人 Google 账号，依然不在支持范围内。见上面的 <a href="#news">AI 访问动态</a>。</p></details>
 <details><summary>Gemini 免费版还能用 Pro 模型吗？</summary>
