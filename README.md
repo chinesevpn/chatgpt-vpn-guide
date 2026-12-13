@@ -1,6 +1,6 @@
 # 2026 在中国大陆用 ChatGPT / Claude / Gemini：注册、防封号与网络环境完整手册
 
-> **最后核实：2026 年 12 月 4 日**
+> **最后核实：2026 年 12 月 13 日**
 > 我是一个每天工作离不开 AI 工具的人，这份手册整理了这两年在国内使用 ChatGPT、Claude、Gemini 踩过的坑：怎么注册、为什么封号、报错怎么办、网络环境怎么选。长期维护，建议 Star ⭐ 收藏。
 > 网页版（阅读体验更好）：**https://chinesevpn.github.io/chatgpt-vpn-guide/**
 
@@ -20,6 +20,31 @@
 ## AI 访问动态（持续更新）
 
 > 这里记录和「在国内用 AI 工具」直接相关的新变化，以及它对你意味着什么。新的在上，旧的往下沉。
+
+### 2026-12-13｜Gemini 成了「蒸馏」新目标，Google 开始封可疑账号；百度上架的 18 个 Gemini 模型被撤，买「第三方 Gemini」的要当心
+
+<strong>一、Google 开始封一批可疑的 Gemini 账号。</strong>
+
+12 月 3 日 Android Headlines 等科技媒体转述 The Information 的报道：OpenAI 和 Anthropic 收紧之后，一些中国 AI 公司转而用 Google 的 Gemini 4 模型做「蒸馏」，也就是大量调用别家模型、拿回答去训练自己的模型。Google DeepMind 注意到异常流量，开始封可疑账号，并在准备更多防护。封了多少、封的是哪些公司，报道没说，Google 也没给出原话声明。
+
+<strong>二、百度平台上的 18 个 Gemini 模型被撤了。</strong>
+
+Dataconomy 同日报道，截至 11 月 30 日，百度一个模型交易平台的国际版上，有 18 个 Google Gemini 模型被撤下，这些模型是经由两家不知名的供应商挂上去的。Google 表示正在调查，意思是这些上架并没有得到授权。
+
+<strong>这和普通用户有什么关系？</strong>
+
+封的是做蒸馏的公司账号，不是个人用户，单纯在网页上聊天的人一般碰不到。但有两件事值得记住：
+
+- <strong>第三方渠道的 Gemini 一样不稳</strong>。前几期说过 Claude、OpenAI 都在管中转，现在 Google 这边也在查未授权的转售，买「Gemini 中转」「Gemini API 低价」的，平台随时可能断；
+- <strong>大陆依然不在 Gemini 的支持范围里</strong>，Google 的支持地区名单里，中国大陆只写了「仅限 Workspace」，这一点没有变化。
+
+<strong>我的建议：</strong>
+
+- 用中转、拼车买 Gemini、Claude、GPT 的，<strong>别预充大额</strong>，用多少充多少；
+- 自己的账号别拿去做批量调用、跑脚本，异常流量是各家封号的首要信号；
+- 三家都在收紧，手边至少备两家能用的工具，别把工作压在一个账号上。
+
+*本期参考：[Android Headlines：中国 AI 公司转向蒸馏 Gemini 4（12 月 3 日，英文）](https://www.androidheadlines.com/2026/12/chinese-ai-firms-google-gemini-4-distillation.html) · [Dataconomy：中国 AI 实验室转向 Google Gemini 做蒸馏（12 月 3 日，英文）](https://dataconomy.com/2026/12/03/chinese-ai-labs-turn-to-google-gemini-for-model-distillation/) · [Google：Gemini 网页版支持的国家和地区](https://support.google.com/gemini/answer/13575153)*
 
 ### 2026-12-04｜这一周没有针对中国用户的新规；ChatGPT 12 月 11 日起只剩一种语音，年龄验证目前点名的只有意大利
 
@@ -395,6 +420,9 @@ A：先想清楚再传。证件和自拍由第三方公司 Persona 收集保存�
 **Q：Claude 账号被停用后申诉，钱能退回来吗？**
 A：有人能。2026 年 11 月中旬有用户反映，申诉通过后账号退回免费版、订阅费退回；也有人申诉十来天没有回音。Anthropic 没有公开申诉时限和退款规则。被停用后尽快申诉，如实写用途；通过 App Store 订阅的，可以同时向苹果申请退款。网上卖的「代做身份验证」是冒用他人身份，别碰。见上面的 [AI 访问动态](#ai-访问动态持续更新)。
 
+**Q：网上卖的 Gemini 中转、低价 Gemini API 能买吗？**
+A：不建议，至少别预充大额。2026 年 12 月有报道称，百度一个平台国际版上经由不知名供应商挂出的 18 个 Gemini 模型被撤下，Google 表示正在调查这些未授权的上架；同时 Google 在封做模型蒸馏的可疑账号。和 Claude、OpenAI 一样，第三方转售的渠道随时可能断。见上面的 [AI 访问动态](#ai-访问动态持续更新)。
+
 **Q：ChatGPT 突然要我验证年龄，是要实名了吗？**
 A：不是普遍实名。按 OpenAI 帮助中心的说法，部分地区的用户需要验证年龄，页面上点名的只有意大利，由第三方公司 Persona 处理，可能要自拍或证件；另一种情况是成年人被误判进了青少年模式，可以通过验证改回来。弹出验证时先确认页面是 OpenAI 官方的，别在来路不明的链接里上传证件。见上面的 [AI 访问动态](#ai-访问动态持续更新)。
 
@@ -409,6 +437,7 @@ A：会，因为你的网络出口会受影响。规律是敏感日期前一周�
 
 ## 更新记录
 
+- **2026-12-13**：「AI 访问动态」第十一期：Google 封做 Gemini 蒸馏的可疑账号、百度平台上 18 个未授权 Gemini 模型被撤；FAQ 新增「网上卖的 Gemini 中转、低价 Gemini API 能买吗」；核实日期更新。
 - **2026-12-04**：「AI 访问动态」第十期：这一周没有针对中国用户的新规、ChatGPT 12 月 11 日起 Advanced 和 Standard 语音下线、年龄验证目前点名的只有意大利；FAQ 新增「ChatGPT 突然要我验证年龄，是要实名了吗」；核实日期更新。
 - **2026-11-27**：「AI 访问动态」第九期：OpenAI 新版使用政策要求中转平台先审批、Gemini 支持地区（港澳在列，大陆仅限 Workspace）、「代做 Claude 身份验证」的报价与风险；FAQ 新增「Gemini 在香港能用了，在大陆能用吗」；核实日期更新。
 - **2026-11-21**：「AI 访问动态」第八期：Claude 地区政策生效第一周的用户反馈（证件验证通过后被停用、申诉恢复与退款、「代做身份验证」的风险）；FAQ 新增「Claude 账号被停用后申诉，钱能退回来吗」；核实日期更新。
