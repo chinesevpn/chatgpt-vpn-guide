@@ -1,6 +1,6 @@
 # 2026 在中国大陆用 ChatGPT / Claude / Gemini：注册、防封号与网络环境完整手册
 
-> **最后核实：2026 年 12 月 13 日**
+> **最后核实：2026 年 12 月 19 日**
 > 我是一个每天工作离不开 AI 工具的人，这份手册整理了这两年在国内使用 ChatGPT、Claude、Gemini 踩过的坑：怎么注册、为什么封号、报错怎么办、网络环境怎么选。长期维护，建议 Star ⭐ 收藏。
 > 网页版（阅读体验更好）：**https://chinesevpn.github.io/chatgpt-vpn-guide/**
 
@@ -20,6 +20,41 @@
 ## AI 访问动态（持续更新）
 
 > 这里记录和「在国内用 AI 工具」直接相关的新变化，以及它对你意味着什么。新的在上，旧的往下沉。
+
+### 2026-12-19｜ChatGPT 语音能开摄像头了、Chat 和 Work 合成一个；Gemini 新「Agent」只先给四个国家；AWS 高管：Anthropic、OpenAI 短期不会进中国
+
+<strong>一、ChatGPT 这一周改了三处。</strong>
+
+翻 OpenAI 的更新日志，这一周和国内用户关系比较大的有三条：
+
+- <strong>12 月 14 日，Chat 和 Work 两个标签合成一个</strong>。以后不用切换，简单问题用 Instant，复杂任务会自动切到更高的推理档；ChatGPT 和 Codex 改成共用一份用量额度，Instant 的文字聊天照旧不限量；
+- <strong>12 月 18 日，语音换成 Live 1.2</strong>。免费版和 Go 只能纯语音；Plus、Pro 可以边说话边开摄像头或者共享屏幕，但只在 iOS 和安卓 App 里能用。还加了 15 个新声音，免费版也有。上上期说过 12 月 11 日起语音只剩一种，现在又加回来了；
+- <strong>Intel 芯片的 Mac</strong>：2027 年 1 月 15 日起，ChatGPT 桌面版和 Codex 不再正式支持，已经装好的不会被停用。
+
+对在国内用的人来说，要注意两点：一是<strong>视频通话吃的是持续的上传带宽</strong>，跟纯文字聊天完全不是一回事，节点一抖就卡、就断，要用的话固定一个稳定的节点，别开自动切换；二是视频、屏幕共享只在 App 里有，iPhone 得用外区 Apple ID 装，安卓得有 Google Play。写代码的注意，Codex 现在和聊天共用额度，跑大任务之前先看一眼还剩多少。
+
+<strong>二、Gemini 的新「Agent」标签，首批只给美国、加拿大、澳大利亚、韩国。</strong>
+
+据 Let’s Data Science 等报道，Google 12 月 14 日在 Gemini App 里加了一个免费的「Agent」标签，能跨 Gmail、日历、云端硬盘和网页连续干活，首批只在美国、加拿大、澳大利亚、韩国上线，其他国家要等明年初。香港、日本、新加坡、台湾都不在首批里。
+
+所以这一周你在 Gemini 里找不到这个标签，多半是正常的，不是你的网络有问题。想尝鲜的别急着来回切节点：Google 判断你在哪，一般不只看 IP，还看账号的国家设置、付款信息，频繁换地区反而容易被风控盯上。等它扩到你常用的地区再说。
+
+<strong>三、AWS 高管：Anthropic、OpenAI 短期内不会授权进中国。</strong>
+
+Computer Weekly 12 月 9 日采访了 AWS 前亚太及日本首席技术官 Olivier Klein。他说，中国区的客户可以用 MiniMax 等国产模型和亚马逊自己的模型搭 AI 应用，至于 Anthropic 和 OpenAI，他的原话是，短期内看不到这两家把模型授权到中国。文章也提到，Anthropic 2025 年 9 月起就不再卖给多数股权在中国等不支持地区的公司。
+
+这句话对普通人的意思是：<strong>国内号称「官方授权 Claude」「官方 GPT 企业通道」的云服务和代理商，基本都要打个问号</strong>，背后多半是中转。前几期说过，OpenAI 已经开始审批中转平台，Google 也在查未授权的转售，这类渠道随时可能断。
+
+顺带说一个传闻：11 月底有大陆用户晒截图，说被封的 Claude 账号恢复了，有的重新登录就能用，有的出现了新的申诉入口，MarsBit 等快讯网站转了。Anthropic 没有任何回应，支持地区名单也没变，里面依然没有中国大陆、香港、澳门。而这一周（12 月 16 日）NodeSeek 上还有人发帖，封号通知写的就是违反「支持地区政策」。别把个例当成政策松动，更别为了等「解封」继续往被封的号里充钱。
+
+<strong>我的建议：</strong>
+
+- 想用 ChatGPT 视频通话的，先在 App 里用纯语音试几天，看节点稳不稳，再考虑开视频；
+- Gemini 新功能先看官方上线名单，别为了一个标签换地区；
+- 买「官方授权」AI 渠道之前，先问清楚是谁的账号、走的谁的 API，别预充大额；
+- Claude 被封了，按 Anthropic 的流程申诉一次，同时把重要对话导出，手边备好 ChatGPT 或 Gemini。
+
+*本期参考：[OpenAI：ChatGPT 更新日志（12 月 14 日、18 日，英文）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) · [Let’s Data Science：Google 在四个国家推出个人版 Gemini Agent（12 月 14 日，英文）](https://letsdatascience.com/news/google-launches-gemini-agent-for-personal-use-in-four-countr-809d1086) · [Computer Weekly：Anthropic、OpenAI 不进中国，AWS 推模型选择（12 月 9 日，英文）](https://www.computerweekly.com/news/366655720/AWS-pushes-model-choice-as-Anthropic-OpenAI-stay-out-of-China) · [KuCoin 快讯转 MarsBit：大陆 Claude 账号据称恢复（11 月 27 日，英文）](https://www.kucoin.com/news/flash/claude-accounts-in-china-reportedly-unbanned-amid-anthropic-s-stock-price-drop) · [NodeSeek：Claude 被封，第一次是因为违反地区政策（12 月 16 日）](https://nodeseek.com/post-1133609-1) · [Anthropic 支持地区政策（英文）](https://www.anthropic.com/supported-countries)*
 
 ### 2026-12-13｜Gemini 成了「蒸馏」新目标，Google 开始封可疑账号；百度上架的 18 个 Gemini 模型被撤，买「第三方 Gemini」的要当心
 
@@ -437,6 +472,7 @@ A：会，因为你的网络出口会受影响。规律是敏感日期前一周�
 
 ## 更新记录
 
+- **2026-12-19**：「AI 访问动态」第十二期：ChatGPT 合并 Chat 和 Work、语音 Live 1.2 支持视频和屏幕共享、Intel Mac 停止支持；Gemini Agent 首批四国；AWS 高管谈 Anthropic、OpenAI 不进中国与 11 月底「解封」传闻；核实日期更新。
 - **2026-12-13**：「AI 访问动态」第十一期：Google 封做 Gemini 蒸馏的可疑账号、百度平台上 18 个未授权 Gemini 模型被撤；FAQ 新增「网上卖的 Gemini 中转、低价 Gemini API 能买吗」；核实日期更新。
 - **2026-12-04**：「AI 访问动态」第十期：这一周没有针对中国用户的新规、ChatGPT 12 月 11 日起 Advanced 和 Standard 语音下线、年龄验证目前点名的只有意大利；FAQ 新增「ChatGPT 突然要我验证年龄，是要实名了吗」；核实日期更新。
 - **2026-11-27**：「AI 访问动态」第九期：OpenAI 新版使用政策要求中转平台先审批、Gemini 支持地区（港澳在列，大陆仅限 Workspace）、「代做 Claude 身份验证」的报价与风险；FAQ 新增「Gemini 在香港能用了，在大陆能用吗」；核实日期更新。

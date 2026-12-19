@@ -59,7 +59,7 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:26px 0 52px;colo
 "headline":"2026 中国怎么用 ChatGPT / Claude / Gemini？注册、防封号与网络环境手册",
 "inLanguage":"zh-CN",
 "datePublished":"2026-09-21",
-"dateModified":"2026-12-13",
+"dateModified":"2026-12-19",
 "author":{"@type":"Person","name":"AI 访问手册"},
 "description":"在中国大陆稳定使用 ChatGPT、Claude、Gemini：注册要点、封号原因与防封清单、常见报错对照表、网络环境选择。"
 }
@@ -93,7 +93,7 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:26px 0 52px;colo
 <div class="wrap">
 <h1>2026 中国怎么用 <em>ChatGPT / Claude / Gemini</em>？<br>注册、防封号与网络环境手册</h1>
 <p>能看 YouTube 不代表能用 ChatGPT——AI 平台对网络的判定标准完全不同。这份手册整理了在国内使用三大 AI 工具的完整打法：注册要点、封号原因、报错排查、网络环境怎么选。</p>
-<div class="meta">最后核实：2026 年 12 月 13 日 · 长期更新，欢迎收藏 ⭐ · <a href="https://github.com/chinesevpn/chatgpt-vpn-guide">GitHub 版</a></div>
+<div class="meta">最后核实：2026 年 12 月 19 日 · 长期更新，欢迎收藏 ⭐ · <a href="https://github.com/chinesevpn/chatgpt-vpn-guide">GitHub 版</a></div>
 </div>
 </header>
 
@@ -116,6 +116,32 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:26px 0 52px;colo
 <section id="news">
 <h2>AI 访问动态（持续更新）</h2>
 <p class="note">这里记录和「在国内用 AI 工具」直接相关的新变化，以及它对你意味着什么。新的在上，旧的往下沉。</p>
+<div class="card">
+<h3>2026-12-19｜ChatGPT 语音能开摄像头了、Chat 和 Work 合成一个；Gemini 新「Agent」只先给四个国家；AWS 高管：Anthropic、OpenAI 短期不会进中国</h3>
+<p><strong>一、ChatGPT 这一周改了三处。</strong></p>
+<p>翻 OpenAI 的更新日志，这一周和国内用户关系比较大的有三条：</p>
+<ul>
+<li><strong>12 月 14 日，Chat 和 Work 两个标签合成一个</strong>。以后不用切换，简单问题用 Instant，复杂任务会自动切到更高的推理档；ChatGPT 和 Codex 改成共用一份用量额度，Instant 的文字聊天照旧不限量；</li>
+<li><strong>12 月 18 日，语音换成 Live 1.2</strong>。免费版和 Go 只能纯语音；Plus、Pro 可以边说话边开摄像头或者共享屏幕，但只在 iOS 和安卓 App 里能用。还加了 15 个新声音，免费版也有。上上期说过 12 月 11 日起语音只剩一种，现在又加回来了；</li>
+<li><strong>Intel 芯片的 Mac</strong>：2027 年 1 月 15 日起，ChatGPT 桌面版和 Codex 不再正式支持，已经装好的不会被停用。</li>
+</ul>
+<p>对在国内用的人来说，要注意两点：一是<strong>视频通话吃的是持续的上传带宽</strong>，跟纯文字聊天完全不是一回事，节点一抖就卡、就断，要用的话固定一个稳定的节点，别开自动切换；二是视频、屏幕共享只在 App 里有，iPhone 得用外区 Apple ID 装，安卓得有 Google Play。写代码的注意，Codex 现在和聊天共用额度，跑大任务之前先看一眼还剩多少。</p>
+<p><strong>二、Gemini 的新「Agent」标签，首批只给美国、加拿大、澳大利亚、韩国。</strong></p>
+<p>据 Let’s Data Science 等报道，Google 12 月 14 日在 Gemini App 里加了一个免费的「Agent」标签，能跨 Gmail、日历、云端硬盘和网页连续干活，首批只在美国、加拿大、澳大利亚、韩国上线，其他国家要等明年初。香港、日本、新加坡、台湾都不在首批里。</p>
+<p>所以这一周你在 Gemini 里找不到这个标签，多半是正常的，不是你的网络有问题。想尝鲜的别急着来回切节点：Google 判断你在哪，一般不只看 IP，还看账号的国家设置、付款信息，频繁换地区反而容易被风控盯上。等它扩到你常用的地区再说。</p>
+<p><strong>三、AWS 高管：Anthropic、OpenAI 短期内不会授权进中国。</strong></p>
+<p>Computer Weekly 12 月 9 日采访了 AWS 前亚太及日本首席技术官 Olivier Klein。他说，中国区的客户可以用 MiniMax 等国产模型和亚马逊自己的模型搭 AI 应用，至于 Anthropic 和 OpenAI，他的原话是，短期内看不到这两家把模型授权到中国。文章也提到，Anthropic 2025 年 9 月起就不再卖给多数股权在中国等不支持地区的公司。</p>
+<p>这句话对普通人的意思是：<strong>国内号称「官方授权 Claude」「官方 GPT 企业通道」的云服务和代理商，基本都要打个问号</strong>，背后多半是中转。前几期说过，OpenAI 已经开始审批中转平台，Google 也在查未授权的转售，这类渠道随时可能断。</p>
+<p>顺带说一个传闻：11 月底有大陆用户晒截图，说被封的 Claude 账号恢复了，有的重新登录就能用，有的出现了新的申诉入口，MarsBit 等快讯网站转了。Anthropic 没有任何回应，支持地区名单也没变，里面依然没有中国大陆、香港、澳门。而这一周（12 月 16 日）NodeSeek 上还有人发帖，封号通知写的就是违反「支持地区政策」。别把个例当成政策松动，更别为了等「解封」继续往被封的号里充钱。</p>
+<p><strong>我的建议：</strong></p>
+<ul>
+<li>想用 ChatGPT 视频通话的，先在 App 里用纯语音试几天，看节点稳不稳，再考虑开视频；</li>
+<li>Gemini 新功能先看官方上线名单，别为了一个标签换地区；</li>
+<li>买「官方授权」AI 渠道之前，先问清楚是谁的账号、走的谁的 API，别预充大额；</li>
+<li>Claude 被封了，按 Anthropic 的流程申诉一次，同时把重要对话导出，手边备好 ChatGPT 或 Gemini。</li>
+</ul>
+<p style="font-size:13px;color:var(--muted)">本期参考：<a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes" rel="nofollow">OpenAI 更新日志</a> · <a href="https://letsdatascience.com/news/google-launches-gemini-agent-for-personal-use-in-four-countr-809d1086" rel="nofollow">Let’s Data Science</a> · <a href="https://www.computerweekly.com/news/366655720/AWS-pushes-model-choice-as-Anthropic-OpenAI-stay-out-of-China" rel="nofollow">Computer Weekly</a> · <a href="https://www.kucoin.com/news/flash/claude-accounts-in-china-reportedly-unbanned-amid-anthropic-s-stock-price-drop" rel="nofollow">KuCoin 转 MarsBit</a> · <a href="https://nodeseek.com/post-1133609-1" rel="nofollow">NodeSeek</a> · <a href="https://www.anthropic.com/supported-countries" rel="nofollow">Anthropic 支持地区</a></p>
+</div>
 <div class="card">
 <h3>2026-12-13｜Gemini 成了「蒸馏」新目标，Google 开始封可疑账号；百度上架的 18 个 Gemini 模型被撤，买「第三方 Gemini」的要当心</h3>
 <p><strong>一、Google 开始封一批可疑的 Gemini 账号。</strong></p>
